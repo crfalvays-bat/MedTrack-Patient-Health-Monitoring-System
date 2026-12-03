@@ -1,1 +1,0 @@
-# MedTrack UML Class Diagram
