@@ -38,3 +38,9 @@
 0. Exit
 ==================================================
 ```
+
+---
+
+## Project Links & Presentation
+* **YouTube Code & Demo Walkthrough:** [Watch the 5–8 Minute Presentation](https://youtu.be/Gm8VR8W6qoY)
+* **LinkedIn Project Post:** [View LinkedIn Post](https://www.linkedin.com/feed/update/urn:li:activity:7534856087116791808/)
