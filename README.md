@@ -1,4 +1,4 @@
-# MedTrack-Patient-Health-Monitoring-System in C++
+# MedTrack: Object-Oriented Patient Health Monitoring System in C++
 
 **Author:** Yino Alva  
 **Faculty Advisor:** Dr. Victor Govindaswamy  
